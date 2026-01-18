@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nama": "Universitas Indonesia (Kampus Salemba)",
+    "alamat": "Jl. Salemba Raya No.4, Jakarta Pusat",
+    "latitude": -6.1987,
+    "longitude": 106.8496,
+    "info": "Kampus UI untuk Fakultas Kedokteran dan program pascasarjana"
+  },
+  {
+    "id": 2,
+    "nama": "Universitas Negeri Jakarta (UNJ)",
+    "alamat": "Jl. Rawamangun Muka, Jakarta Timur",
+    "latitude": -6.1966,
+    "longitude": 106.8801,
+    "info": "Perguruan tinggi negeri dengan fokus pendidikan dan kependidikan"
+  },
+  {
+    "id": 3,
+    "nama": "Universitas Trisakti",
+    "alamat": "Jl. Kyai Tapa No.1, Grogol, Jakarta Barat",
+    "latitude": -6.1682,
+    "longitude": 106.7886,
+    "info": "Universitas swasta besar dengan berbagai fakultas teknik dan ekonomi"
+  },
+  {
+    "id": 4,
+    "nama": "Universitas Tarumanagara",
+    "alamat": "Jl. Letjen S. Parman No.1, Jakarta Barat",
+    "latitude": -6.1675,
+    "longitude": 106.7915,
+    "info": "Universitas swasta ternama di Jakarta Barat"
+  },
+  {
+    "id": 5,
+    "nama": "Universitas Bina Nusantara (BINUS) Anggrek",
+    "alamat": "Jl. Kebon Jeruk Raya No.27, Jakarta Barat",
+    "latitude": -6.2015,
+    "longitude": 106.7821,
+    "info": "Kampus BINUS dengan fokus IT dan bisnis"
+  },
+  {
+    "id": 6,
+    "nama": "Universitas Budi Luhur",
+    "alamat": "Jl. Ciledug Raya, Jakarta Selatan",
+    "latitude": -6.2376,
+    "longitude": 106.7755,
+    "info": "Universitas swasta dengan bidang teknologi dan komunikasi"
+  },
+  {
+    "id": 7,
+    "nama": "Universitas Nasional (UNAS)",
+    "alamat": "Jl. Sawo Manila, Pasar Minggu, Jakarta Selatan",
+    "latitude": -6.2943,
+    "longitude": 106.8257,
+    "info": "Salah satu universitas swasta tertua di Jakarta"
+  },
+  {
+    "id": 8,
+    "nama": "Universitas Muhammadiyah Jakarta (UMJ)",
+    "alamat": "Jl. KH. Ahmad Dahlan, Cirendeu, Jakarta Selatan",
+    "latitude": -6.3093,
+    "longitude": 106.7512,
+    "info": "Universitas berbasis keislaman di Jakarta Selatan"
+  },
+  {
+    "id": 9,
+    "nama": "Universitas Pancasila",
+    "alamat": "Jl. Srengseng Sawah, Jagakarsa, Jakarta Selatan",
+    "latitude": -6.3379,
+    "longitude": 106.8232,
+    "info": "Kampus dengan lingkungan hijau dan tenang"
+  },
+  {
+    "id": 10,
+    "nama": "Universitas Jayabaya",
+    "alamat": "Jl. Pulomas Selatan Kav.23, Jakarta Timur",
+    "latitude": -6.1939,
+    "longitude": 106.8829,
+    "info": "Universitas swasta dengan berbagai program studi"
+  },
+  {
+    "id": 11,
+    "nama": "Universitas Guna Darma",
+    "alamat": "Jl. Gunawarman No.79, West Rawa, Kebayoran Baru, Jakarta",
+    "latitude": -6.296656367906705,
+    "longitude": 106.83074450488999,
+    "info": "Universitas swasta dengan berbagai program studi"
+  }
+]
